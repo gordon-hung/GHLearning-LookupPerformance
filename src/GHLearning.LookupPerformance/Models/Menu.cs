@@ -1,4 +1,4 @@
-﻿namespace GHLearning_DotNet_Lookup_Performance.Models;
+﻿namespace GHLearning.LookupPerformance.Models;
 
 public class Menu
 {
