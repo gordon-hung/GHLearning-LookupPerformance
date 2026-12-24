@@ -1,6 +1,6 @@
-﻿using GHLearning.LookupPerformance.Models;
+﻿using GHLearning.LookupPerformanceSample.Models;
 
-namespace GHLearning.LookupPerformance.Services;
+namespace GHLearning.LookupPerformanceSample.Services;
 
 public static class MenuBuilder
 {

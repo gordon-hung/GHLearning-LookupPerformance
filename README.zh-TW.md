@@ -1,4 +1,4 @@
-# ghlearning-lookupperformance
+# ghlearning-lookup-performance-sample
 
 ![Benchmark](https://img.shields.io/badge/Benchmark-DotNet-blue)
 
@@ -12,7 +12,7 @@
 ## 專案結構
 
 ```
-src/GHLearning.LookupPerformance
+src/GHLearning.LookupPerformanceSample
 ├── Benchmarks
 │   └── MenuBenchmark.cs   # [MemoryDiagnoser]，[Params] RootCount = 100/1000/5000、ChildPerRoot = 10/50
 ├── Models
@@ -22,7 +22,7 @@ src/GHLearning.LookupPerformance
 └── Program.cs             # BenchmarkRunner.Run<MenuBenchmark>()
 ```
 
-根命名空間為 `GHLearning.LookupPerformance`。
+根命名空間為 `GHLearning.LookupPerformanceSample`。
 
 ## 使用方法
 
@@ -30,7 +30,7 @@ src/GHLearning.LookupPerformance
 2. 以 Release 模式執行 Benchmark：
 
 ```bash
-dotnet run -c Release --project src/GHLearning.LookupPerformance
+dotnet run -c Release --project src/GHLearning.LookupPerformanceSample
 ```
 
 3. 結果存放於 `BenchmarkDotNet.Artifacts/results/`：

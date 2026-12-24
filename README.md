@@ -1,4 +1,4 @@
-# ghlearning-lookupperformance
+# ghlearning-lookup-performance-sample
 
 ![Benchmark](https://img.shields.io/badge/Benchmark-DotNet-blue)
 
@@ -12,7 +12,7 @@ A [BenchmarkDotNet](https://benchmarkdotnet.org/) console app that compares two 
 ## Project structure
 
 ```
-src/GHLearning.LookupPerformance
+src/GHLearning.LookupPerformanceSample
 ├── Benchmarks
 │   └── MenuBenchmark.cs   # [MemoryDiagnoser], [Params] RootCount = 100/1000/5000, ChildPerRoot = 10/50
 ├── Models
@@ -22,7 +22,7 @@ src/GHLearning.LookupPerformance
 └── Program.cs             # BenchmarkRunner.Run<MenuBenchmark>()
 ```
 
-The root namespace is `GHLearning.LookupPerformance`.
+The root namespace is `GHLearning.LookupPerformanceSample`.
 
 ## Usage
 
@@ -30,7 +30,7 @@ The root namespace is `GHLearning.LookupPerformance`.
 2. Run the benchmark in Release mode:
 
 ```bash
-dotnet run -c Release --project src/GHLearning.LookupPerformance
+dotnet run -c Release --project src/GHLearning.LookupPerformanceSample
 ```
 
 3. Results are written to `BenchmarkDotNet.Artifacts/results/`:

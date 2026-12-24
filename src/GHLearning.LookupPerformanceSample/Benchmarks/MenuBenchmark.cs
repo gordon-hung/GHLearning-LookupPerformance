@@ -1,9 +1,9 @@
 ﻿using BenchmarkDotNet.Attributes;
 
-using GHLearning.LookupPerformance.Models;
-using GHLearning.LookupPerformance.Services;
+using GHLearning.LookupPerformanceSample.Models;
+using GHLearning.LookupPerformanceSample.Services;
 
-namespace GHLearning.LookupPerformance.Benchmarks;
+namespace GHLearning.LookupPerformanceSample.Benchmarks;
 
 [MemoryDiagnoser]
 public class MenuBenchmark

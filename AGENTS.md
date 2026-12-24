@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **ghlearning-lookupperformance**.
+Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **ghlearning-lookup-performance-sample**.
 
 ## Read the README first
 
@@ -15,12 +15,12 @@ The README explains what this sample demonstrates, how it is organised and how t
 
 ## Repository facts
 
-- GitHub: `gordon-hung/ghlearning-lookupperformance`
-- Solution: `GHLearning.LookupPerformance.slnx`
+- GitHub: `gordon-hung/ghlearning-lookup-performance-sample`
+- Solution: `GHLearning.LookupPerformanceSample.slnx`
 - Target framework: .NET 11 (`net11.0`), defined in the project file.
 - Root namespace: `GHLearning.*`. Keep namespaces aligned with project and folder names.
 - Projects:
-  - `src/GHLearning.LookupPerformance/GHLearning.LookupPerformance.csproj` (library/app)
+  - `src/GHLearning.LookupPerformanceSample/GHLearning.LookupPerformanceSample.csproj` (library/app)
 
 ## Build and test
 
